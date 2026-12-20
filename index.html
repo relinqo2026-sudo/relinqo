@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#09090b">
+    <meta name="description" content="relinqo smart QR tags help lost belongings find their way home. Private, simple, and made for school life.">
+    <title>relinqo — Lost it. Scan it. Find it.</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22%237657df%22/><text x=%2232%22 y=%2245%22 text-anchor=%22middle%22 font-family=%22Arial%22 font-size=%2242%22 font-weight=%22bold%22 fill=%22white%22>r</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="nav" aria-label="Primary navigation">
+      <a class="brand" href="#" aria-label="relinqo home">relinqo<span>.</span></a>
+      <a class="nav-cta" href="#waitlist">Join the waitlist <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="hero" id="top">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Made for everyday life</p>
+          <h1>Lost it.<br><em>Scan it.</em><br>Find it.</h1>
+          <p class="hero-lede">One tiny tag connects a lost belonging to its owner — without sharing private details.</p>
+          <div class="hero-actions">
+            <button class="primary-button" id="scan-button" type="button">
+              <span class="button-icon" aria-hidden="true">↗</span>
+              Scan the tag
+            </button>
+            <a class="text-link" href="#how">See how it works <span aria-hidden="true">↓</span></a>
+          </div>
+          <p class="scan-status" id="scan-status" role="status" aria-live="polite"></p>
+        </div>
+
+        <div class="tag-stage" aria-label="Interactive relinqo QR tag">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="tag-wrap" id="tag-wrap">
+            <div class="tag">
+              <div class="tag-hole"></div>
+              <div class="tag-face">
+                <div class="finder finder-tl"></div>
+                <div class="finder finder-tr"></div>
+                <div class="finder finder-bl"></div>
+                <div class="qr-grid" aria-hidden="true"></div>
+              </div>
+              <div class="tag-edge"></div>
+            </div>
+          </div>
+          <p class="drag-note"><span aria-hidden="true">↔</span> Move to explore</p>
+        </div>
+      </section>
+
+      <section class="proof-strip" aria-label="Service highlights">
+        <div><strong>Private</strong><span>Your details stay hidden</span></div>
+        <div><strong>Simple</strong><span>No app needed to scan</span></div>
+        <div><strong>Connected</strong><span>Built for UAE communities</span></div>
+      </section>
+
+      <section class="how section" id="how">
+        <div class="section-heading">
+          <p class="eyebrow"><span></span> How it works</p>
+          <h2>From lost to<br><em>found.</em></h2>
+        </div>
+        <div class="steps">
+          <article class="step">
+            <span class="step-number">01</span>
+            <div class="step-icon attach-icon" aria-hidden="true"><i></i></div>
+            <h3>Attach</h3>
+            <p>Choose a sticker, keychain or bag tag and add it to the things you take everywhere.</p>
+          </article>
+          <article class="step">
+            <span class="step-number">02</span>
+            <div class="step-icon register-icon" aria-hidden="true"><i></i></div>
+            <h3>Register</h3>
+            <p>Link your tag once to a private relinqo profile. No personal details are printed on it.</p>
+          </article>
+          <article class="step">
+            <span class="step-number">03</span>
+            <div class="step-icon return-icon" aria-hidden="true"><i></i></div>
+            <h3>Get found</h3>
+            <p>The finder scans, sends a private message and helps the item find its way back to you.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="products section">
+        <div class="section-heading">
+          <p class="eyebrow"><span></span> The collection</p>
+          <h2>One tag.<br><em>Everywhere.</em></h2>
+        </div>
+        <div class="product-grid">
+          <article class="product-card stick-card">
+            <div class="product-art" aria-hidden="true">
+              <div class="mini-tag mini-stick"><b></b><i></i></div>
+            </div>
+            <div class="product-meta"><div><span>01</span><h3>Stick</h3></div><p>For laptops, bottles, books and lunchboxes.</p></div>
+          </article>
+          <article class="product-card key-card">
+            <div class="product-art" aria-hidden="true">
+              <div class="mini-key"><span></span><b></b></div>
+            </div>
+            <div class="product-meta"><div><span>02</span><h3>Key</h3></div><p>For keys, bags, cards and everyday carry.</p></div>
+          </article>
+          <article class="product-card go-card">
+            <div class="product-art" aria-hidden="true">
+              <div class="mini-bag-tag"><span></span><b></b></div>
+            </div>
+            <div class="product-meta"><div><span>03</span><h3>Go</h3></div><p>For school bags, luggage and big adventures.</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="waitlist section" id="waitlist">
+        <div class="waitlist-copy">
+          <p class="eyebrow"><span></span> Early access</p>
+          <h2>Be first<br>in line.</h2>
+          <p>Join students and schools across the UAE who want a smarter way to protect the things that matter.</p>
+        </div>
+        <form class="waitlist-form" id="waitlist-form" name="waitlist" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="waitlist">
+          <p class="honeypot"><label>Do not fill: <input name="bot-field"></label></p>
+          <label>
+            <span>Name</span>
+            <input name="name" type="text" autocomplete="name" placeholder="Your name" required>
+          </label>
+          <label>
+            <span>Email</span>
+            <input name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          </label>
+          <label>
+            <span>School <small>optional</small></span>
+            <input name="school" type="text" placeholder="School or community">
+          </label>
+          <label>
+            <span>I'm interested in</span>
+            <select name="tag">
+              <option>Stick — stickers</option>
+              <option>Key — keychain</option>
+              <option>Go — bag tag</option>
+              <option>All relinqo tags</option>
+            </select>
+          </label>
+          <button class="primary-button submit-button" type="submit">Join the waitlist <span aria-hidden="true">↗</span></button>
+          <p class="form-note">Free to join. We’ll only email you about the relinqo launch.</p>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="#top">relinqo<span>.</span></a>
+      <p>Helping everything find its way back.</p>
+      <a href="https://www.instagram.com/relinqo/" target="_blank" rel="noreferrer">Instagram ↗</a>
+      <span>© <span id="year"></span> relinqo</span>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
